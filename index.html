@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Dua 💕</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fff5f8;
+      color: #6a1b3a;
+      text-align: center;
+    }
+
+    .hero {
+      padding: 60px 20px 40px;
+      background: linear-gradient(to bottom, #ffb6c1, #ffd6e0);
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 46px;
+      margin: 10px 0;
+    }
+
+    .hero p {
+      font-size: 17px;
+    }
+
+    section {
+      padding: 45px 20px;
+    }
+
+    .gallery img {
+      width: 90%;
+      max-width: 320px;
+      border-radius: 25px;
+      margin: 15px 0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .text {
+      font-size: 18px;
+      line-height: 1.8;
+      max-width: 340px;
+      margin: auto;
+    }
+
+    .love-box {
+      background: #ffe0ea;
+      margin: 40px 20px;
+      padding: 35px 20px;
+      border-radius: 30px;
+      font-size: 19px;
+      font-weight: 500;
+    }
+
+    .final {
+      background: linear-gradient(to top, #ffb6c1, #ffd6e0);
+      padding: 65px 20px;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+    }
+
+    .final h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 42px;
+    }
+
+    footer {
+      padding: 30px;
+      font-family: 'Great Vibes', cursive;
+      font-size: 26px;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      animation: float 5s linear infinite;
+      color: #ff4d6d;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-100vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <!-- Dua's photo -->
+    <img src="dua.jpg" alt="Dua 💖">
+
+    <h1>Dua 💕</h1>
+    <p>
+      Happy Propose Day  
+      to my favorite person 🌷
+    </p>
+  </div>
+
+  <section class="gallery">
+    <img src="./dua.jpg" alt="Dua">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+    <img src="https://images.unsplash.com/photo-1526040652367-ac003a0475fe">
+  </section>
+
+  <section class="text">
+    <p>
+      Dua, you are my comfort person,  
+      my safe place, and my calm in chaos.
+    </p>
+    <p>
+      With you, everything feels lighter,  
+      warmer, and full of love 💖
+    </p>
+  </section>
+
+  <div class="love-box">
+    I would love to do everything with you —  
+    good or bad, happy or hard,  
+    every moment, every day 🌸
+  </div>
+
+  <div class="final">
+    <h2>So Dua… 💍</h2>
+    <p style="font-size:17px; max-width:320px; margin:auto;">
+      With all my heart,
+      I just want to ask you one thing…
+    </p>
+    <h2>Will you stay forever with me as my bestfriend as my partner in crime ? ❤️</h2>
+  </div>
+
+  <footer>
+    Always with you 🌹
+  </footer>
+
+  <script>
+    setInterval(() => {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "💗";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (14 + Math.random() * 16) + "px";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }, 600);
+  </script>
+
+</body>
+</html>
+
+
